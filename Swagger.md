@@ -17,4 +17,7 @@
    如果是springMVC的话，那就要用社区开发的项目了。下图中第一个红框：springfox
 ![]
 
-4. 很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/
+4. 很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/，目的是要把这个集成到自己的项目中。
+找到发行版本说明文档，打开之~
+![]![]
+   这个文档写的非常简单明了，赞一下，建议把3.Quick start guides看完。
