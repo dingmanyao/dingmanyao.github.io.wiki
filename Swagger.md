@@ -8,14 +8,13 @@
    最后一个是swagger和一些开源的整合
 ![]
 
-3. 重点来说下Open Source Integrations
-进入这个页面，主要是分成两个部分；一个部分是Swagger团队开发的项目，一个部分是社区开发的项目。截图如下
+3. 重点来说下Open Source Integrations，进入这个页面，主要是分成两个部分；一个部分是Swagger团队开发的项目，一个部分是社区开发的项目。截图如下
 ![]
 
-在Swagger-Group Projects里面有两个java的整合，后面对应的有描述，如果用的是J2EE规范做的项目，是可以用这里的项目的。（个人非常喜欢Jersey，它是官方指定的JAXRS的参考实现）
+   在Swagger-Group Projects里面有两个java的整合，后面对应的有描述，如果用的是J2EE规范做的项目，是可以用这里的项目的。（个人非常喜欢Jersey，它是官方指定的JAXRS的参考实现）
 ![]
 
-如果是springMVC的话，那就要用社区开发的项目了。下图中第一个红框：springfox
+   如果是springMVC的话，那就要用社区开发的项目了。下图中第一个红框：springfox
 ![]
 
-1. 很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/
+4. 很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/
