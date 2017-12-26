@@ -18,4 +18,4 @@
 如果是springMVC的话，那就要用社区开发的项目了。下图中第一个红框：springfox
 ![]
 
-很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/
+1. 很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/
