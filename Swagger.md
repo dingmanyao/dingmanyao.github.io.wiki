@@ -20,4 +20,11 @@
 4. 很不幸，项目中用的是springMVC，so，打开springfox的官网：https://springfox.github.io/springfox/，目的是要把这个集成到自己的项目中。
 找到发行版本说明文档，打开之~
 ![]![]
-   这个文档写的非常简单明了，赞一下，建议把3.Quick start guides看完。
+   这个文档写的非常简单明了，赞一下，建议全部看完哈。你会发现它只讲了springMVC&springboot的用法，如果你的项目只是springMVC的，没有用springboot，那么你就要看11. Answers to common questions and problems。
+带大家看下11. Answers to common questions and problems
+![]
+点击链接，把里面的例子抄一下就ok啦。访问地址就是http://localhost:port/项目名字/swagger-ui.html
+5. 注意点：这里面写法很多，是springmvc&springboot是一种写法，只有springmvc是一种写法，Jersey（JAX-RS）的是一种写法。即使你的项
+   目是springmvc，那写法又分配置版的和注解版的。如果你的项目是第一种，或者最后一种，都还好，官方文档说的很清楚。要是第二种，只是
+   springmvc的项目，就很恶心了，嗯，是的。或者你还可以用swagger-maven插件，用插件就是免去了写java类了。注意版本的问题，我这里用的
+   是springfox-2.7.0版本，它要求spring的版本在4.1.5以上。你要是spring版本低，那就用低版本的swagger。
